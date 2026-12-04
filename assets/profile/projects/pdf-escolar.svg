@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2A2028"/><stop offset="1" stop-color="#46313B"/></linearGradient></defs>
+<rect width="1200" height="360" rx="24" fill="url(#b)"/>
+<text x="54" y="77" fill="#E7A5A2" font-family="Arial" font-size="18" font-weight="700" letter-spacing="4">DESKTOP · DOCUMENT TOOLS</text>
+<text x="54" y="157" fill="#FFF7F6" font-family="Arial" font-size="52" font-weight="700">PDF Escolar</text>
+<text x="56" y="209" fill="#E9D6DA" font-family="Arial" font-size="24">Elegir páginas · Ordenar · Crear PDF</text>
+<rect x="56" y="262" width="220" height="34" rx="17" fill="#68434C"/><text x="166" y="285" fill="#FFD7D1" font-family="Arial" font-size="16" text-anchor="middle">PYTHON  /  LOCAL</text>
+<g transform="translate(760 48)"><rect x="16" y="12" width="128" height="228" rx="12" fill="#3B2931" stroke="#D78F91" stroke-width="2"/><rect x="35" y="37" width="90" height="8" rx="4" fill="#E5AAA5"/><rect x="35" y="61" width="80" height="5" rx="3" fill="#967C84"/><rect x="35" y="78" width="86" height="5" rx="3" fill="#967C84"/><rect x="35" y="95" width="62" height="5" rx="3" fill="#967C84"/>
+<rect x="174" y="0" width="128" height="228" rx="12" fill="#F5E9E8" stroke="#D78F91" stroke-width="2"/><rect x="193" y="25" width="90" height="8" rx="4" fill="#B9656C"/><rect x="193" y="49" width="80" height="5" rx="3" fill="#BEA8AC"/><rect x="193" y="66" width="86" height="5" rx="3" fill="#BEA8AC"/><rect x="193" y="83" width="62" height="5" rx="3" fill="#BEA8AC"/>
+<path d="M148 122H168m-8-8 8 8-8 8" fill="none" stroke="#F0B9B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="12" width="128" height="228" rx="12" fill="#3B2931" stroke="#D78F91" stroke-width="2"/><rect x="349" y="37" width="90" height="8" rx="4" fill="#E5AAA5"/><rect x="349" y="61" width="80" height="5" rx="3" fill="#967C84"/><rect x="349" y="78" width="86" height="5" rx="3" fill="#967C84"/><rect x="349" y="95" width="62" height="5" rx="3" fill="#967C84"/></g>
+</svg>
