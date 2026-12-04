@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#201D38"/><stop offset="1" stop-color="#342949"/></linearGradient></defs>
+<rect width="1200" height="360" rx="24" fill="url(#b)"/>
+<text x="54" y="77" fill="#B9A6F3" font-family="Arial" font-size="18" font-weight="700" letter-spacing="4">DATA QUALITY · ENGINEERING</text>
+<text x="54" y="157" fill="#F8F5FF" font-family="Arial" font-size="52" font-weight="700">Datalog Comparison</text>
+<text x="56" y="209" fill="#D9D0EB" font-family="Arial" font-size="24">ECU · Dinamómetro · Evidencia comparable</text>
+<rect x="56" y="262" width="250" height="34" rx="17" fill="#4B3E67"/><text x="181" y="285" fill="#E0D5FF" font-family="Arial" font-size="16" text-anchor="middle">JAVASCRIPT  /  EXPERIMENTAL</text>
+<g transform="translate(730 72)"><path d="M0 44H430M0 113H430M0 182H430" stroke="#5F527B" stroke-width="2"/>
+<path d="M10 44 C50 44 45 23 82 23 S125 68 160 62 215 8 251 34 320 80 356 59 399 21 420 35" fill="none" stroke="#9BE0D0" stroke-width="5" stroke-linecap="round"/>
+<path d="M10 113 C48 113 60 147 95 136 S143 86 180 97 228 147 265 126 320 83 353 111 394 143 420 127" fill="none" stroke="#E9B36E" stroke-width="5" stroke-linecap="round"/>
+<path d="M10 182 C54 182 70 168 105 174 S166 205 202 191 250 163 287 177 347 207 382 189 408 170 420 180" fill="none" stroke="#B9A6F3" stroke-width="5" stroke-linecap="round"/>
+<g fill="#9BE0D0"><circle cx="160" cy="62" r="6"/><circle cx="356" cy="59" r="6"/></g><g fill="#E9B36E"><circle cx="180" cy="97" r="6"/><circle cx="353" cy="111" r="6"/></g></g>
+</svg>
