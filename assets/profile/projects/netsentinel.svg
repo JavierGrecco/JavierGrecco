@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142638"/><stop offset="1" stop-color="#1D394B"/></linearGradient><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#A9D6E8" stroke-opacity=".08"/></pattern></defs>
+<rect width="1200" height="360" rx="24" fill="url(#b)"/><rect width="1200" height="360" rx="24" fill="url(#g)"/>
+<text x="54" y="77" fill="#6BD7C6" font-family="Arial" font-size="18" font-weight="700" letter-spacing="4">NETWORK OBSERVABILITY</text>
+<text x="54" y="157" fill="#F3F7FA" font-family="Arial" font-size="52" font-weight="700">NetSentinel</text>
+<text x="56" y="209" fill="#BCD0DC" font-family="Arial" font-size="24">Inventario · Monitoreo · Diagnóstico local</text>
+<rect x="56" y="262" width="190" height="34" rx="17" fill="#254A58"/><text x="151" y="285" fill="#9BE4D7" font-family="Arial" font-size="16" text-anchor="middle">PYTHON  /  SQLITE</text>
+<g transform="translate(720 65)"><rect x="0" y="0" width="420" height="228" rx="16" fill="#0D1B26" stroke="#5BAEA8" stroke-opacity=".5" stroke-width="2"/><rect x="24" y="24" width="112" height="12" rx="6" fill="#5BAEA8"/><rect x="24" y="54" width="170" height="8" rx="4" fill="#507184"/><rect x="24" y="81" width="370" height="1" fill="#355465"/>
+<path d="M40 178 L120 132 L190 153 L265 91 L350 112" fill="none" stroke="#6BD7C6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#F0B66C"><circle cx="40" cy="178" r="6"/><circle cx="190" cy="153" r="6"/><circle cx="350" cy="112" r="6"/></g>
+<path d="M40 178L190 153L265 91L350 112" stroke="#6BD7C6" stroke-width="2" stroke-opacity=".25" fill="none"/>
+<g fill="#233F4E"><rect x="24" y="196" width="70" height="10" rx="5"/><rect x="106" y="196" width="55" height="10" rx="5"/><rect x="173" y="196" width="92" height="10" rx="5"/></g></g>
+</svg>
