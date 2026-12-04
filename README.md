@@ -1,72 +1,112 @@
 <div align="center">
-
-# Javier Grecco
-
-### IT Operations · Incident Response · Reliability · AI-assisted Product & Project Management
-
-**Operaciones críticas, mejora de procesos y conducción de productos digitales con IA.**
-
-[LinkedIn](https://www.linkedin.com/in/javier-grecco/) · [GitHub](https://github.com/JavierGrecco)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg">
+    <img src="assets/profile/hero-light.svg" width="100%" alt="Javier Grecco — IT Operations, Product Ownership y proyectos de software">
+  </picture>
+  <p>
+    <a href="https://www.linkedin.com/in/javier-grecco/">LinkedIn</a> ·
+    <a href="https://github.com/JavierGrecco">GitHub</a>
+  </p>
 </div>
 
----
+## Sobre mí
 
-## Perfil profesional
+Trabajo en **IT Operations**, con más de 15 años de experiencia en operación crítica, monitoreo, respuesta a incidentes, confiabilidad y mejora de procesos. Me interesa entender qué está pasando, ordenar la evidencia y convertir los problemas operativos en acciones concretas.
 
-Profesional de IT Operations con más de 15 años de experiencia en operación crítica, monitoreo, análisis y coordinación de incidentes, confiabilidad y mejora de procesos. Mi recorrido combina seguimiento de servicios y procesos de negocio, gestión de situaciones críticas, análisis de métricas, comunicación con equipos y responsables, y trabajo sobre la calidad de la operación.
+En paralelo, conduzco proyectos propios de software como **Product Owner y gestor de proyectos**. Combino conocimiento del problema, investigación y desarrollo asistido por IA para definir productos, priorizar su evolución y validar que cada entrega cumpla lo esperado.
 
-En paralelo, conduzco proyectos propios de software como **Product Owner y gestor de proyectos**, combinando mi experiencia de dominio con IA generativa para investigar, diseñar, programar, probar y evolucionar herramientas. Mi aporte está en definir qué problema resolver, establecer el rumbo, priorizar, revisar las decisiones técnicas, evaluar los resultados y guiar las iteraciones hasta cumplir criterios de calidad concretos.
+## Proyectos destacados
 
-## Experiencia en IT Operations
+Una selección de proyectos que muestra distintos problemas y enfoques. Las miniaturas son ilustraciones originales de cada proyecto, no capturas de sus interfaces.
 
-- **Monitoreo y confiabilidad:** seguimiento de procesos y servicios críticos con Datadog y New Relic; análisis de señales, desvíos, disponibilidad y errores.
-- **Gestión de incidentes:** triage, evaluación de impacto, escalamiento, coordinación de guardias y War Rooms, comunicación de estado y seguimiento hasta la resolución.
-- **Postmortems y mejora continua:** análisis de incidentes, identificación de patrones y oportunidades de mejora, definición y seguimiento de acciones.
-- **Métricas y calidad operativa:** trabajo con indicadores, tendencias, tableros, datos operativos y calidad de los registros para mejorar la visibilidad y la toma de decisiones.
-- **Procesos y workflows:** análisis de circuitos de trabajo, controles, puntos de fricción y oportunidades para hacer más consistentes los procesos.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JavierGrecco/NetSentinel">
+        <img src="assets/profile/projects/netsentinel.svg" width="100%" alt="Ilustración de NetSentinel: inventario y observabilidad de redes">
+      </a>
+      <h3>NetSentinel</h3>
+      Aplicación web local para inventario, observabilidad y diagnóstico de redes autorizadas. Prioriza la procedencia de las observaciones, el historial y la trazabilidad.
+      <p><sub><strong>DESARROLLO ACTIVO</strong> · Python · FastAPI · SQLite</sub></p>
+      <a href="https://github.com/JavierGrecco/NetSentinel">Repositorio</a> ·
+      <a href="https://github.com/JavierGrecco/NetSentinel/tree/main/docs">Documentación</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JavierGrecco/Rubrova">
+        <img src="assets/profile/projects/rubrova.svg" width="100%" alt="Ilustración de Rubrova: punto de venta y gestión comercial">
+      </a>
+      <h3>Rubrova</h3>
+      Plataforma de gestión comercial POS + ERP que reúne ventas, caja, inventario, compras y administración sobre datos coherentes y trazables.
+      <p><sub><strong>INGENIERÍA Y VALIDACIÓN</strong> · Java · PostgreSQL · lsFusion</sub></p>
+      <a href="https://github.com/JavierGrecco/Rubrova">Repositorio</a> ·
+      <a href="https://github.com/JavierGrecco/Rubrova/blob/main/docs/ENGINEERING_MASTER.md">Estado y evidencia</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JavierGrecco/RastroX">
+        <img src="assets/profile/projects/rastrox.svg" width="100%" alt="Ilustración de RastroX: orientación, rutas y GPS">
+      </a>
+      <h3>RastroX</h3>
+      Aplicación Android para descubrir lugares, planificar salidas, registrar recorridos GPS y preparar recursos para uso sin conexión.
+      <p><sub><strong>ANDROID · APK DEBUG PARA PRUEBAS</strong> · GPS · BRouter</sub></p>
+      <a href="https://github.com/JavierGrecco/RastroX">Repositorio</a> ·
+      <a href="https://github.com/JavierGrecco/RastroX/actions/workflows/android-ci.yml">Compilaciones de prueba</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JavierGrecco/SOPTRAZ">
+        <img src="assets/profile/projects/soptraz.svg" width="100%" alt="Ilustración de SOPTRAZ: diagnóstico y soporte técnico">
+      </a>
+      <h3>SOPTRAZ</h3>
+      Kit de diagnóstico y soporte técnico portable. Field reúne informes locales de sistema, procesos, servicios, dispositivos y almacenamiento.
+      <p><sub><strong>CLI DISPONIBLE · DESARROLLO ACTIVO</strong> · Go · Offline-first</sub></p>
+      <a href="https://github.com/JavierGrecco/SOPTRAZ">Repositorio</a> ·
+      <a href="https://github.com/JavierGrecco/SOPTRAZ#-empezar-a-utilizarlo">Primeros pasos</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JavierGrecco/PDF-Escolar">
+        <img src="assets/profile/projects/pdf-escolar.svg" width="100%" alt="Ilustración de PDF Escolar: selección y organización de páginas">
+      </a>
+      <h3>PDF Escolar</h3>
+      Aplicación de escritorio en español para seleccionar páginas de varios PDF, ordenarlas y crear documentos nuevos. Los archivos se procesan localmente.
+      <p><sub><strong>BETA PÚBLICA</strong> · Python · Windows · macOS</sub></p>
+      <a href="https://github.com/JavierGrecco/PDF-Escolar">Repositorio</a> ·
+      <a href="https://github.com/JavierGrecco/PDF-Escolar/releases/tag/v0.1.0-beta.1">Descargar beta</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JavierGrecco/Datalog-Comparison">
+        <img src="assets/profile/projects/datalog.svg" width="100%" alt="Ilustración de Datalog Comparison: análisis de señales y registros de motor">
+      </a>
+      <h3>Datalog Comparison</h3>
+      Demo experimental para evaluar la compatibilidad de registros ECU y dinamómetro, explicar las limitaciones de los datos y bloquear comparaciones no justificadas.
+      <p><sub><strong>DEMO EXPERIMENTAL</strong> · JavaScript · Calidad de datos</sub></p>
+      <a href="https://github.com/JavierGrecco/Datalog-Comparison">Repositorio</a> ·
+      <a href="https://github.com/JavierGrecco/Datalog-Comparison/tree/main/docs">Criterios y documentación</a>
+    </td>
+  </tr>
+</table>
 
-## Product Ownership y desarrollo asistido por IA
+## Cómo trabajo
 
-En mis proyectos personales utilizo asistentes de IA como herramienta de implementación y aceleración. No delego en ellos la responsabilidad del producto: conduzco el proceso y respondo por las decisiones, el alcance y la aceptación del resultado.
+- **Operaciones IT:** monitoreo y confiabilidad, análisis de incidentes, triage, escalamiento, postmortems y mejora de procesos.
+- **Dirección de producto:** visión, alcance, requisitos, prioridades, roadmap y criterios de aceptación.
+- **Calidad y control:** revisión de arquitectura, seguridad e integridad de datos; pruebas, evidencia y seguimiento de pendientes.
+- **Desarrollo asistido por IA:** utilizo asistentes como apoyo de implementación e iteración. La dirección del producto, las decisiones y la aceptación de los resultados siguen bajo mi responsabilidad.
 
-- Defino la visión, el problema, los usuarios, el alcance funcional y las prioridades.
-- Investigo alternativas y proyectos de referencia para elegir soluciones adecuadas.
-- Transformo necesidades en requisitos, reglas de negocio, roadmap y criterios de aceptación.
-- Guío a la IA en el diseño y la implementación; reviso la arquitectura, la seguridad, la integridad de los datos y la experiencia de uso.
-- Ejecuto y reviso pruebas, evalúo los resultados y detecto diferencias entre lo solicitado y lo entregado.
-- Solicito ajustes, vuelvo a probar y continúo iterando hasta alcanzar el comportamiento y la calidad esperados.
-- Mantengo documentación, decisiones, pendientes y estado real del proyecto para distinguir lo implementado de lo que sigue en diseño o validación.
+En mis empleos, mi experiencia se centra en operaciones, incidentes y mejora de procesos. La conducción de proyectos de software y la automatización corresponden a mis proyectos personales.
 
-En esos proyectos propios también identifico tareas que conviene automatizar y conduzco la implementación de controles, validaciones de datos y workflows para reducir errores y hacer más consistentes los procesos del producto. Esa automatización corresponde a mis proyectos personales: en mis empleos, mi aporte estuvo en la operación, el análisis de problemas, la gestión de incidentes y la mejora de procesos, controles y flujos de trabajo, no en liderar proyectos propios de automatización.
+## Herramientas
 
-Esta forma de trabajo me permite aplicar mi experiencia en operaciones, análisis, calidad y gestión de problemas a la creación de herramientas concretas. La IA participa en la programación y el desarrollo; **la dirección del producto, las prioridades y la aceptación siguen siendo responsabilidad mía**.
+**Experiencia operativa:** Datadog, New Relic, gestión de incidentes, métricas, postmortems y coordinación de respuesta.
 
-## Proyectos principales
-
-| Proyecto | Qué demuestra |
-|---|---|
-| [NetSentinel](https://github.com/JavierGrecco/NetSentinel) | Inventario, observabilidad y diagnóstico local de redes autorizadas. Arquitectura, trazabilidad, seguridad y validación de una herramienta orientada a operaciones IT. |
-| [Datalog Comparison](https://github.com/JavierGrecco/Datalog-Comparison) | Calidad de datos, reconocimiento de canales, validación de unidades y evaluación responsable de registros ECU y dinamómetro. |
-| [PDF Escolar](https://github.com/JavierGrecco/PDF-Escolar) | Definición y evolución de una aplicación de escritorio en español, con procesamiento local, beta pública y controles de distribución. |
-| [Rubrova](https://github.com/JavierGrecco/Rubrova) | Conducción de un producto amplio POS + ERP, con arquitectura local-first, trazabilidad comercial, seguridad y estrategia de pruebas. |
-
-Los proyectos tienen distintos niveles de madurez. Cada repositorio documenta su alcance, sus validaciones y las funciones que todavía están en desarrollo.
-
-## Herramientas y tecnologías
-
-**En experiencia operativa:** Datadog, New Relic, análisis de incidentes, métricas operativas, postmortems y coordinación de respuesta.
-
-**En proyectos personales y desarrollo asistido por IA:** Python, Groovy, JavaScript, FastAPI, SQLite, PostgreSQL, Java, lsFusion, PySide6, Playwright y GitHub Actions.
-
-Las tecnologías de los proyectos describen herramientas utilizadas en su construcción y validación; no implican experiencia de administración empresarial con cada plataforma.
+**Utilizadas en proyectos personales:** Python, Groovy, JavaScript, FastAPI, SQLite, PostgreSQL, Java, lsFusion, PySide6, Playwright y GitHub Actions. La presencia de una tecnología en esta lista indica uso en proyectos; no implica experiencia de administración empresarial con cada plataforma.
 
 ---
 
 <div align="center">
-
-**Contacto profesional**
-
-[linkedin.com/in/javier-grecco](https://www.linkedin.com/in/javier-grecco/)
-
+  <strong>Contacto profesional</strong><br>
+  <a href="https://www.linkedin.com/in/javier-grecco/">linkedin.com/in/javier-grecco</a> ·
+  <a href="https://github.com/JavierGrecco">github.com/JavierGrecco</a>
 </div>
