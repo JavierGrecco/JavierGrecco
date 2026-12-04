@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151D2B"/><stop offset="1" stop-color="#242F43"/></linearGradient></defs>
+<rect width="1200" height="360" rx="24" fill="url(#b)"/>
+<text x="54" y="77" fill="#6CC9F0" font-family="Arial" font-size="18" font-weight="700" letter-spacing="4">FIELD DIAGNOSTICS</text>
+<text x="54" y="157" fill="#F4F7FB" font-family="Arial" font-size="52" font-weight="700">SOPTRAZ</text>
+<text x="56" y="209" fill="#C4D1E2" font-family="Arial" font-size="24">Diagnóstico · Evidencias · Soporte técnico</text>
+<rect x="56" y="262" width="190" height="34" rx="17" fill="#2C4359"/><text x="151" y="285" fill="#A4DDF4" font-family="Arial" font-size="16" text-anchor="middle">GO  /  OFFLINE-FIRST</text>
+<g transform="translate(760 54)"><rect x="0" y="0" width="340" height="248" rx="20" fill="#101925" stroke="#5C9FC0" stroke-opacity=".65" stroke-width="2"/>
+<path d="M32 50H308M32 102H308M32 154H308M32 206H308" stroke="#3A4B60" stroke-width="2"/>
+<g fill="#284960" stroke="#65BDE4" stroke-width="2"><rect x="32" y="24" width="52" height="52" rx="12"/><rect x="108" y="76" width="52" height="52" rx="12"/><rect x="184" y="128" width="52" height="52" rx="12"/><rect x="260" y="180" width="52" height="52" rx="12"/></g>
+<g fill="none" stroke="#82D4EF" stroke-width="4" stroke-linecap="round"><path d="M46 51h24M58 39v24M122 102l12 12 18-25M199 154h22M199 166h22M273 204l10 10 18-23"/></g>
+</g>
+</svg>
